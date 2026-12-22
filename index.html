@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!--
+==================================================
+  LANDING PAGE PERSONAL — FERNANDO SÁNCHEZ MEJÍA
+  Objetivo: presentar mi perfil como Auditor y
+  Consultor de TI, mi experiencia, mis proyectos,
+  habilidades y medios de contacto en una sola
+  página con HTML semántico y accesible.
+  Basado en el Proyecto Final del Curso de HTML
+  de Platzi.
+==================================================
+-->
+
+<head>
+  <!--
+  --------------------------------------------------
+    METADATOS ESENCIALES
+    Codificación de caracteres y viewport para que
+    la página se vea bien en celular y escritorio.
+  --------------------------------------------------
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--
+  --------------------------------------------------
+    SEO BÁSICO
+    Título de la pestaña, descripción y palabras
+    clave que usan los buscadores como Google.
+  --------------------------------------------------
+  -->
+  <title>Fernando Sánchez Mejía | Auditor y Consultor de TI</title>
+  <meta name="description"
+    content="Perfil de Fernando Sánchez Mejía, Auditor y Consultor de TI apasionado por el mundo de la tecnología. Auditoría de TI, riesgos, continuidad de negocio, análisis de datos y desarrollo web.">
+  <meta name="keywords"
+    content="auditor de TI, consultor de TI, riesgos tecnológicos, continuidad de negocio, ISO 27001, ISO 22301, COBIT, análisis de datos, desarrollo web">
+  <meta name="author" content="Fernando Sánchez Mejía">
+  <meta name="robots" content="index, follow">
+
+  <!--
+  --------------------------------------------------
+    OPEN GRAPH Y TWITTER CARD
+    Controlan cómo se ve la tarjeta de la página
+    cuando se comparte en LinkedIn, WhatsApp o X.
+    Cuando la página esté publicada, cambia las
+    rutas por la URL completa del sitio.
+  --------------------------------------------------
+  -->
+  <meta property="og:title" content="Fernando Sánchez Mejía | Auditor y Consultor de TI">
+  <meta property="og:description"
+    content="Auditor y Consultor de TI apasionado por el mundo de la tecnología. Conoce mi experiencia, proyectos y habilidades.">
+  <meta property="og:image" content="assets/images/perfil/fernando-web.png">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="es_MX">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fernando Sánchez Mejía | Auditor y Consultor de TI">
+  <meta name="twitter:description" content="Auditor y Consultor de TI apasionado por el mundo de la tecnología.">
+  <meta name="twitter:image" content="assets/images/perfil/fernando-web.png">
+
+  <!--
+  --------------------------------------------------
+    HOJA DE ESTILOS
+    Colores negro, rojo y blanco en estilos.css.
+  --------------------------------------------------
+  -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+  <!--
+  --------------------------------------------------
+    ENLACE PARA SALTAR AL CONTENIDO
+    Accesibilidad: permite a quien navega con
+    teclado o lector de pantalla saltarse el menú.
+  --------------------------------------------------
+  -->
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+
+  <!--
+  ==================================================
+    HEADER PRINCIPAL
+    Marca personal, menú de navegación con anclas
+    a cada sección y botón para descargar el CV.
+  ==================================================
+  -->
+  <header class="site-header" role="banner">
+    <a class="brand" href="#inicio" aria-label="Fernando Sánchez Mejía - Inicio">
+      <span class="brand-initials" aria-hidden="true">FS</span>
+      <span>Fernando Sánchez Mejía</span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#laboratorio">Laboratorio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn-small" href="assets/documents/cv-fernando-sanchez-mejia.pdf" download
+      aria-label="Descargar CV en PDF">Descargar CV</a>
+  </header>
+
+  <!--
+  ==================================================
+    CONTENIDO PRINCIPAL
+  ==================================================
+  -->
+  <main id="contenido-principal" role="main">
+
+    <!--
+    --------------------------------------------------
+      HERO
+      Presentación: nombre, título profesional,
+      frase, botones de acción, estadísticas rápidas
+      con <data> y foto de perfil con <figure>.
+    --------------------------------------------------
+    -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-text">
+        <p class="hero-greeting">¡Hola! Soy</p>
+        <h1 id="hero-titulo">Fernando Sánchez Mejía</h1>
+        <p class="hero-role"><strong>Auditor y Consultor de TI</strong></p>
+        <p class="hero-tagline">Apasionado por el mundo de la tecnología</p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#proyectos">Ver mis proyectos</a>
+          <a class="btn btn-outline" href="#contacto">Contáctame</a>
+        </div>
+
+        <ul class="hero-stats">
+          <li>
+            <data value="6">6+</data>
+            <span>años en auditoría, consultoría y riesgos</span>
+          </li>
+          <li>
+            <data value="3">3+</data>
+            <span>años en desarrollo y Python</span>
+          </li>
+          <li>
+            <data value="200">200+</data>
+            <span>proveedores evaluados</span>
+          </li>
+          <li>
+            <data value="7">7</data>
+            <span>proyectos propios</span>
+          </li>
+        </ul>
+      </div>
+
+      <figure class="hero-photo">
+        <img src="assets/images/perfil/fernando-web.png" alt="Fotografía de Fernando Sánchez Mejía"
+          width="750" height="800" loading="eager">
+      </figure>
+    </section>
+
+    <!--
+    --------------------------------------------------
+      SOBRE MÍ
+      Mi historia en formato storytelling: UNAM,
+      Deloitte, Minsait, continuidad de negocio,
+      pasión por la tecnología y tiempo libre.
+    --------------------------------------------------
+    -->
+    <section id="sobre-mi" class="section" aria-labelledby="sobre-mi-titulo">
+      <h2 id="sobre-mi-titulo">Mi historia</h2>
+
+      <p>
+        Siempre me ha gustado la tecnología. Estudié la Licenciatura en
+        Informática en la <strong>UNAM</strong>, y ahí escuché una idea que se
+        me quedó grabada: la ciencia de datos nace de almacenar información con
+        la esperanza de que alguien la utilice en el futuro.
+      </p>
+
+      <p>
+        Una profesora vio mi actitud, mis calificaciones y mi forma de ser, y me
+        recomendó para trabajar en <strong>Deloitte</strong>. Ahí entré con el
+        puesto de <strong>Risk Advisory</strong>, revisando que más de 200
+        proveedores cumplieran con los requerimientos de la norma
+        <strong>ISO 27001</strong>.
+      </p>
+
+      <p>
+        Después di el salto a la <strong>consultoría</strong> en
+        <strong>Minsait</strong>, con clientes como Openbank/Santander, BBVA y
+        Allianz. En el proyecto de Allianz llevé parte de la
+        <strong>continuidad de negocio</strong>, y eso me abrió un nuevo camino.
+        Me dediqué a ese tema en <strong>Actinver</strong> y en
+        <strong>Profuturo</strong>, con análisis de impacto al negocio (BIA) y
+        análisis de riesgos bajo la norma <strong>ISO 22301</strong>.
+      </p>
+
+      <p>
+        En Profuturo también descubrí una pasión por el
+        <strong>análisis de datos</strong> y el <strong>desarrollo web</strong>,
+        para contar los hallazgos de forma más clara y visual.
+      </p>
+
+      <h3>¿Por qué me apasiona la tecnología?</h3>
+      <p>Porque cambia todo el tiempo y siempre hay algo nuevo que aprender.</p>
+
+      <h3>Fuera del trabajo</h3>
+      <p>
+        Leo mucho y organizo lo que aprendo en mi Biblioteca de Conocimiento.
+        Tengo un podcast de superación personal, hago ejercicio y experimento
+        creando apps, música y videojuegos.
+      </p>
+    </section>
+
+    <!--
+    --------------------------------------------------
+      EXPERIENCIA
+      Muro de logos de las empresas donde he
+      trabajado y de los clientes que atendí con
+      Minsait. Sin textos: si quieren detalles,
+      me contactan. Cada cuadro muestra el logo
+      desde assets/images/ y su alt dice el nombre
+      de la empresa para lectores de pantalla.
+    --------------------------------------------------
+    -->
+    <section id="experiencia" class="section section-dark" aria-labelledby="experiencia-titulo">
+      <h2 id="experiencia-titulo">Dónde he trabajado</h2>
+
+      <h3 class="label">Empresas</h3>
+      <ul class="logo-wall">
+        <li><img src="assets/images/deloitte.jpg" alt="Deloitte"></li>
+        <li><img src="assets/images/Minsait.webp" alt="Minsait"></li>
+        <li><img src="assets/images/Actinver.png" alt="Actinver"></li>
+        <li><img src="assets/images/Profuturo.webp" alt="Profuturo"></li>
+      </ul>
+
+      <h3 class="label">Clientes con Minsait</h3>
+      <ul class="logo-wall">
+        <li><img src="assets/images/Openbank%20Santander.png" alt="Openbank Santander"></li>
+        <li><img src="assets/images/BBVA.avif" alt="BBVA"></li>
+        <li><img src="assets/images/Allianz.png" alt="Allianz"></li>
+      </ul>
+    </section>
+
+    <!--
+    --------------------------------------------------
+      PROYECTOS
+      Cada proyecto va en un <article> con título,
+      descripción, herramientas y enlace. Los que
+      aún no tienen enlace dicen "Próximamente".
+    --------------------------------------------------
+    -->
+    <section id="proyectos" class="section" aria-labelledby="proyectos-titulo">
+      <h2 id="proyectos-titulo">Mis proyectos</h2>
+      <p>Cosas que he construido para aprender, organizarme y compartir lo que sé.</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Biblioteca de Conocimiento (CAL) Definitiva</h3>
+          <p>Mi base de conocimiento en Notion con libros, cursos, podcasts, videos y más, organizada para aprender y recordar.</p>
+          <ul class="tags" aria-label="Herramientas">
+            <li>Notion</li>
+          </ul>
+          <a class="card-link"
+            href="https://rural-jute-bff.notion.site/284b1737d6c28122afe3eddea2b7ca8c?v=284b1737d6c281858216000cdbb82f2f"
+            target="_blank" rel="noopener">Ver biblioteca ↗</a>
+        </article>
+
+        <article class="card">
+          <h3>Podcast Jaguar Negro</h3>
+          <p>Podcast de superación personal sobre ejercicio, salud, productividad y aprendizaje.</p>
+          <ul class="tags" aria-label="Plataformas">
+            <li>Spotify</li>
+            <li>YouTube</li>
+          </ul>
+          <a class="card-link" href="https://open.spotify.com/show/1dTpXFqErdRUxPYwoHJUOZ" target="_blank"
+            rel="noopener">Escuchar en Spotify ↗</a>
+        </article>
+
+        <article class="card">
+          <h3>Matriz Eisenhower</h3>
+          <p>App con un agente de chat que clasifica las actividades del día según su urgencia e importancia.</p>
+          <ul class="tags" aria-label="Herramientas">
+            <li>Google AI Studio</li>
+            <li>Vibe Coding</li>
+          </ul>
+          <a class="card-link" href="https://matriz-eisenhower.ai.studio/" target="_blank" rel="noopener">Abrir app ↗</a>
+        </article>
+
+        <article class="card">
+          <h3>Habit Tracker de los 7 hábitos</h3>
+          <p>Seguimiento de hábitos basado en «Los 7 hábitos de la gente altamente efectiva».</p>
+          <ul class="tags" aria-label="Herramientas">
+            <li>Google AI Studio</li>
+            <li>Vibe Coding</li>
+          </ul>
+          <a class="card-link" href="https://habit-tracker-de-los-7-h-bitos-de-la-gente-altame.ai.studio/"
+            target="_blank" rel="noopener">Abrir app ↗</a>
+        </article>
+
+        <article class="card">
+          <h3>Superman: Defender of Metropolis</h3>
+          <p>Videojuego de acción en pixel art. Diseñé los personajes y el fondo de la ciudad, y compuse la música.</p>
+          <ul class="tags" aria-label="Herramientas">
+            <li>Google AI Studio</li>
+            <li>Claude</li>
+            <li>ChatGPT</li>
+            <li>Suno</li>
+          </ul>
+          <a class="card-link" href="https://github.com/Freddy875/Google-AI-Studio---Videjueho-de-Superman"
+            target="_blank" rel="noopener">Ver en GitHub ↗</a>
+        </article>
+
+        <article class="card card-soon">
+          <h3>Ex Libris</h3>
+          <p>Próximamente.</p>
+        </article>
+
+        <article class="card card-soon">
+          <h3>Chatea con tu libro</h3>
+          <p>Próximamente.</p>
+        </article>
+      </div>
+    </section>
+
+    <!--
+    --------------------------------------------------
+      HABILIDADES Y CERTIFICACIONES
+      Habilidades agrupadas por categoría en listas
+      de definiciones (<dl>): cada <dt> es la
+      categoría y cada <dd> sus elementos. Después,
+      certificaciones y cursos en listas.
+    --------------------------------------------------
+    -->
+    <section id="habilidades" class="section section-dark" aria-labelledby="habilidades-titulo">
+      <h2 id="habilidades-titulo">Habilidades y certificaciones</h2>
+
+      <dl class="skills">
+        <div>
+          <dt>Normas y marcos</dt>
+          <dd>ISO 27001, ISO 22301, NIST, ITIL, COBIT, PCI DSS, COSO, SOX, CUB 67, ITGC, SAFe, SCRUM, PMBOK</dd>
+        </div>
+        <div>
+          <dt>Riesgo y continuidad</dt>
+          <dd>Análisis de impacto al negocio (BIA), análisis de riesgos</dd>
+        </div>
+        <div>
+          <dt>Datos</dt>
+          <dd>Excel, Power Query, tablas dinámicas, dashboards, SQL</dd>
+        </div>
+        <div>
+          <dt>Programación</dt>
+          <dd>Python, HTML, CSS, COBOL</dd>
+        </div>
+        <div>
+          <dt>Librerías de Python</dt>
+          <dd>pathlib, os, shutil, sys, math, random, datetime, time, re, collections, zipfile, unittest, pygame, PySide6, rich, colorama</dd>
+        </div>
+        <div>
+          <dt>Ofimática y colaboración</dt>
+          <dd>Word, PowerPoint, Outlook, OneDrive, SharePoint, Power Apps, Power Automate, Notion</dd>
+        </div>
+        <div>
+          <dt>Inteligencia artificial</dt>
+          <dd>Claude, Claude Code, ChatGPT, Copilot, Google AI Studio, Antigravity, Vibe Coding</dd>
+        </div>
+        <div>
+          <dt>Habilidades blandas</dt>
+          <dd>Proactividad, trabajo en equipo, escucha empática, empatía, liderazgo, pensamiento analítico, atención al detalle, comunicación efectiva, resolución de problemas, aprendizaje continuo, adaptabilidad, resiliencia</dd>
+        </div>
+      </dl>
+
+      <div class="certs">
+        <div>
+          <h3>Certificaciones</h3>
+          <ul>
+            <li>ITIL 4 Foundation – PeopleCert (<time datetime="2021">2021</time>)</li>
+            <li>Prompt Engineering – Platzi (<time datetime="2023">2023</time>)</li>
+            <li>Project Management – Google/Coursera (<time datetime="2024">2024</time>)</li>
+            <li>Claude (<time datetime="2025">2025</time>)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Cursos</h3>
+          <ul>
+            <li>Power Apps y Power Automate – Platzi</li>
+            <li>Vibe Coding con Google AI Studio – Platzi</li>
+            <li>Google Antigravity 2.0</li>
+            <li>Perplexity AI – Platzi</li>
+            <li>COBOL – Platzi</li>
+            <li>Python TOTAL – Udemy</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!--
+    --------------------------------------------------
+      LABORATORIO
+      Bitácora con tres tipos de entrada: Detrás del
+      proyecto, Mis Proyectos y Esta semana aprendí.
+      Cada entrada es un <article> con fecha en
+      <time>. Las dos entradas son de EJEMPLO:
+      cámbialas por las tuyas.
+    --------------------------------------------------
+    -->
+    <section id="laboratorio" class="section" aria-labelledby="laboratorio-titulo">
+      <h2 id="laboratorio-titulo">Laboratorio</h2>
+      <p>Lo que voy experimentando, construyendo y aprendiendo.</p>
+
+      <ul class="tags tags-legend" aria-label="Tipos de entrada">
+        <li>Detrás del proyecto</li>
+        <li>Mis Proyectos</li>
+        <li>Esta semana aprendí</li>
+      </ul>
+
+      <div class="cards">
+        <!-- Entrada de ejemplo -->
+        <article class="card">
+          <p class="entry-type">Detrás del proyecto</p>
+          <time datetime="2026-12-19">19 de diciembre de 2026</time>
+          <h3>Cómo hice Superman: Defender of Metropolis</h3>
+          <p>De la primera idea al nivel completo: qué herramientas usé, qué salió mal y cómo lo resolví.</p>
+        </article>
+
+        <!-- Entrada de ejemplo -->
+        <article class="card">
+          <p class="entry-type">Esta semana aprendí</p>
+          <time datetime="2026-12-19">19 de diciembre de 2026</time>
+          <h3>HTML semántico para mi Landing Page</h3>
+          <p>Por qué usar header, main, section y article en lugar de div, y cómo mejora la accesibilidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <!--
+    --------------------------------------------------
+      CONTACTO
+      Medios de contacto dentro de <address>. Los
+      botones de WhatsApp y Telegram abren el chat
+      directo sin mostrar el número en la página.
+    --------------------------------------------------
+    -->
+    <section id="contacto" class="section section-red" aria-labelledby="contacto-titulo">
+      <h2 id="contacto-titulo">¿Hablamos?</h2>
+      <p>Escríbeme por el medio que prefieras.</p>
+
+      <address>
+        <ul class="contact-list">
+          <li><a href="mailto:fer875nandosm@gmail.com">Correo</a></li>
+          <li><a href="https://www.linkedin.com/in/fernando-sanchez-mejia/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/Freddy875" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://wa.me/525579432031" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://t.me/+525579432031" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="https://www.youtube.com/@JaguarNegro875" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://open.spotify.com/show/1dTpXFqErdRUxPYwoHJUOZ" target="_blank" rel="noopener">Spotify</a></li>
+        </ul>
+        <p>Ciudad de México, México</p>
+      </address>
+    </section>
+
+  </main>
+
+  <!--
+  ==================================================
+    FOOTER
+    Enlaces rápidos, segundo botón para descargar
+    el CV y derechos de autor.
+  ==================================================
+  -->
+  <footer class="site-footer" role="contentinfo">
+    <nav aria-label="Enlaces del footer">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#laboratorio">Laboratorio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn-small" href="assets/documents/cv-fernando-sanchez-mejia.pdf" download>Descargar mi CV (PDF)</a>
+
+    <p>&copy; <time datetime="2026">2026</time> Fernando Sánchez Mejía. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+
+</html>
